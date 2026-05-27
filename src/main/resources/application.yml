@@ -1,0 +1,16 @@
+server:
+  port: 9191
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+    urls:
+      - name: Restaurant Service
+        url: http://localhost:9091/v3/api-docs
+
+      - name: FoodCatalogue Service
+        url: http://localhost:9093/v3/api-docs
+
+      - name: UserInfo Service
+        url: http://localhost:9092/v3/api-docs
